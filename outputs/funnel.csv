@@ -1,0 +1,6 @@
+step,users,step_conversion_pct,overall_conversion_pct,drop_off_users
+app_open,18000,100.0,100.0,0
+signup,13006,72.3,72.3,4994
+profile_complete,10071,77.4,56.0,2935
+first_action,5705,56.6,31.7,4366
+purchase,1947,34.1,10.8,3758
